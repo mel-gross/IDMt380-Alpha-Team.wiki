@@ -12,7 +12,7 @@
 1. Created a login UI 
 1. Created JSON document with all SVG code (with organized and named layer groups)
 1. Change the login/account SQL DB into JSON format
-1. Alter PHP code to connect the new login/account JSON to the SVG-images JSON file
+1. Alter PHP code to connect the new login/account JSON to the SVG-images JSON file (Console logs only)
 
 ## Planned but Not Completed This Reporting Period
 1. "Save image" feature not working
