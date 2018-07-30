@@ -15,9 +15,11 @@
 1. Alter PHP code to connect the new login/account JSON to the SVG-images JSON file
 
 ## Planned but Not Completed This Reporting Period
+1. "Save image" feature not working
 1. Testing of the first lo-fi prototype
 
 ## Planned for Next Reporting Period
+1. Get the "save image" feature working from a logged account.
 1. Test the lo-fi prototype 
 1. Implement changes gathered from in-class critique and testing takeaways 
 1. Create custom avatars for the accounts
