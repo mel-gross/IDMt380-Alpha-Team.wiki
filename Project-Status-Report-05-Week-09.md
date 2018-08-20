@@ -25,4 +25,4 @@
 #### On schedule 
 
 ## Milestones:
-* Final - week 09
+* Final - week 11
