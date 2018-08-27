@@ -10,9 +10,9 @@
 1. Implement avatars into the working project.
 1. Implemented new, personalized icons.
 1. Implement undo and clear buttons. 
-1. Finalize the saving feature and gallery UI for logged accounts.
 
 ## Planned but Not Completed This Reporting Period
+1. Finalize the saving feature and gallery UI for logged accounts (working but merging problems kept us from implementing it for this demo)
 1. Create textures and exporting options.
 1. Create a tutorial video for the website  (will wait until we have a polished website).
 
